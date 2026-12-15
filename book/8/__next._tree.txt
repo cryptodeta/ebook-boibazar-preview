@@ -1,5 +1,5 @@
-:HL["/ebook-boibazar-preview/_next/static/chunks/2ohaaxqkgsds_.css","style"]
+:HL["/ebook-boibazar-preview/_next/static/chunks/2klp7ej2qa2p7.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"id","t":"d","k":"8","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"book","h":96,"c":"$Q2"}]]
-0:{"b":"APhRrW1iIQGBvAyrMTCJE","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"jlEk9MN69WczxmryNbC1t","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
